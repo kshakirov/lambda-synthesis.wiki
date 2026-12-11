@@ -1,13 +1,11 @@
-# Добро пожаловать в Wiki проекта «Лямбда-Синтез»
+# Lambda Synthesis
 
-Проект посвящен построению статически сертифицированного мета-интерпретатора строго типизированного, ресурсного (Mini-Rust) подмножества $\lambda$-исчисления на метаязыке Idris 2.
+[Русский](https://github.com/kshakirov/lambda-synthesis/wiki/Home-ru) · [Home](https://github.com/kshakirov/lambda-synthesis/wiki/Home)
 
-## Архитектурные принципы
-1. **Разделение миров по Бобу Харперу (PFPL):** Статика (проверка паспортов переменных через индексы Де Брёйна) изолирована от Динамики (тотальное вычисление `eval` на максимальной скорости без рантайм-проверок).
-2. **Лексический анализ по Маркову (НАМ):** Вся грязная работа по изоляции символов и разбору регулярных выражений возложена на Нормальные Алгоритмы Маркова, что делает токенизатор тривиальным.
-3. **Синтаксический разбор по Вирту:** Парсер рекурсивного спуска работает строго в один проход на базе однозначной скобочной грамматики $LL(1)$ без откатов и левой рекурсии.
+We explore how to turn a raw program tree into a typed tree and how to execute it. Lean 4 is the active environment; Refal is a separate rewriting lab. The Idris 2 phase is preserved in the [archive](https://github.com/kshakirov/lambda-synthesis/tree/dev/history).
 
-## Полезные ссылки
-- [[ADR 0001: Выбор представления синтаксиса и контекста]]
-- [[ADR 0002: Спецификация целевого языка Lambda-Core]]
-- [[ADR 0003: Разделение лексического анализа через НАМ-препроцессинг]]
+Start with the [architecture](https://github.com/kshakirov/lambda-synthesis/wiki/Architecture) or the [IronTree étude](https://github.com/kshakirov/lambda-synthesis/wiki/IronTree). Typing, execution, and the front end progress through separate experiments; a completed experiment is not a completed compiler.
+
+- [Project README](https://github.com/kshakirov/lambda-synthesis/blob/dev/README.md) and [Lake commands](https://github.com/kshakirov/lambda-synthesis/blob/dev/src/lean4/README.md)
+- [Research](https://github.com/kshakirov/lambda-synthesis/wiki/Research), [experiments](https://github.com/kshakirov/lambda-synthesis/wiki/Experiments), and [Lean reference](https://github.com/kshakirov/lambda-synthesis/wiki/Reference)
+- [Engineering decisions](https://github.com/kshakirov/lambda-synthesis/wiki/Engineering-Decisions), [roadmap](https://github.com/kshakirov/lambda-synthesis/wiki/Roadmap), and [glossary](https://github.com/kshakirov/lambda-synthesis/wiki/Glossary)

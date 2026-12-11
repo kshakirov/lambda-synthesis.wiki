@@ -67,3 +67,6 @@
 | \*\* Гарантия рантайм-безопасности\*\* | Отсутствует | Частичная (возможны NullPointer, CastException) | **Абсолютная** (доказана теорией типов Мартин-Лёфа) |
 | **Роль eval** | Цикл интерпретатора C/C++ | JIT / Выполнение байткода ВМ | Тотальный элиминатор Idris |
 
+> **Архив / Archive.** Это манифест периода Idris 2, не текущая архитектура.
+> См. [актуальную архитектуру](https://github.com/kshakirov/lambda-synthesis/wiki/Architecture-ru) / [current architecture](https://github.com/kshakirov/lambda-synthesis/wiki/Architecture).
+
